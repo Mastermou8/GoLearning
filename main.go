@@ -1,11 +1,12 @@
 package main
 
 import (
-	"golearning/conditions"
+	"golearning/exercise"
 )
 
 func main() {
 	//conditions.Run()
 	//conditions.RunArr()
-	conditions.RunStructs()
+	//conditions.RunStructs()
+	exercise.RunGame()
 }
