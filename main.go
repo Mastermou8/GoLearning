@@ -5,5 +5,7 @@ import (
 )
 
 func main() {
-	conditions.Run()
+	//conditions.Run()
+	//conditions.RunArr()
+	conditions.RunStructs()
 }
